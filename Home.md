@@ -1,4 +1,4 @@
-# **📝API Specification**
+# **📖API Specification**
 
 ## **baseURI**: localhost:3000
 
